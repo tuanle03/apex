@@ -6,14 +6,78 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AF641D9A2FBEDFAE00EFD3E1 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AF641D992FBEDFAE00EFD3E1 /* WidgetKit.framework */; };
+		AF641D9C2FBEDFAE00EFD3E1 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AF641D9B2FBEDFAE00EFD3E1 /* SwiftUI.framework */; };
+		AF641DA92FBEDFB000EFD3E1 /* ApexWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AF641D972FBEDFAE00EFD3E1 /* ApexWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AF641DA72FBEDFB000EFD3E1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF641D632FBEC90300EFD3E1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF641D962FBEDFAE00EFD3E1;
+			remoteInfo = ApexWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AF641DAE2FBEDFB000EFD3E1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AF641DA92FBEDFB000EFD3E1 /* ApexWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		AF641D6B2FBEC90300EFD3E1 /* Apex.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Apex.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF641D972FBEDFAE00EFD3E1 /* ApexWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ApexWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF641D992FBEDFAE00EFD3E1 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		AF641D9B2FBEDFAE00EFD3E1 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		AF641DAA2FBEDFB000EFD3E1 /* Exceptions for "ApexWidget" folder in "ApexWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = AF641D962FBEDFAE00EFD3E1 /* ApexWidgetExtension */;
+		};
+		AF641DB22FBEE00200EFD3E1 /* Exceptions for "Apex" folder in "ApexWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Shared/ConstructorColors.swift,
+				Shared/CountryFlags.swift,
+				Shared/F1API.swift,
+				Shared/F1Models.swift,
+			);
+			target = AF641D962FBEDFAE00EFD3E1 /* ApexWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		AF641D6D2FBEC90300EFD3E1 /* Apex */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AF641DB22FBEE00200EFD3E1 /* Exceptions for "Apex" folder in "ApexWidgetExtension" target */,
+			);
 			path = Apex;
+			sourceTree = "<group>";
+		};
+		AF641D9D2FBEDFAE00EFD3E1 /* ApexWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AF641DAA2FBEDFB000EFD3E1 /* Exceptions for "ApexWidget" folder in "ApexWidgetExtension" target */,
+			);
+			path = ApexWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +90,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AF641D942FBEDFAE00EFD3E1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF641D9C2FBEDFAE00EFD3E1 /* SwiftUI.framework in Frameworks */,
+				AF641D9A2FBEDFAE00EFD3E1 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,6 +106,8 @@
 			isa = PBXGroup;
 			children = (
 				AF641D6D2FBEC90300EFD3E1 /* Apex */,
+				AF641D9D2FBEDFAE00EFD3E1 /* ApexWidget */,
+				AF641D982FBEDFAE00EFD3E1 /* Frameworks */,
 				AF641D6C2FBEC90300EFD3E1 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +116,18 @@
 			isa = PBXGroup;
 			children = (
 				AF641D6B2FBEC90300EFD3E1 /* Apex.app */,
+				AF641D972FBEDFAE00EFD3E1 /* ApexWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		AF641D982FBEDFAE00EFD3E1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AF641D992FBEDFAE00EFD3E1 /* WidgetKit.framework */,
+				AF641D9B2FBEDFAE00EFD3E1 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +140,12 @@
 				AF641D672FBEC90300EFD3E1 /* Sources */,
 				AF641D682FBEC90300EFD3E1 /* Frameworks */,
 				AF641D692FBEC90300EFD3E1 /* Resources */,
+				AF641DAE2FBEDFB000EFD3E1 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				AF641DA82FBEDFB000EFD3E1 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				AF641D6D2FBEC90300EFD3E1 /* Apex */,
@@ -69,6 +156,28 @@
 			productName = Apex;
 			productReference = AF641D6B2FBEC90300EFD3E1 /* Apex.app */;
 			productType = "com.apple.product-type.application";
+		};
+		AF641D962FBEDFAE00EFD3E1 /* ApexWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF641DAB2FBEDFB000EFD3E1 /* Build configuration list for PBXNativeTarget "ApexWidgetExtension" */;
+			buildPhases = (
+				AF641D932FBEDFAE00EFD3E1 /* Sources */,
+				AF641D942FBEDFAE00EFD3E1 /* Frameworks */,
+				AF641D952FBEDFAE00EFD3E1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AF641D9D2FBEDFAE00EFD3E1 /* ApexWidget */,
+			);
+			name = ApexWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = ApexWidgetExtension;
+			productReference = AF641D972FBEDFAE00EFD3E1 /* ApexWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +190,9 @@
 				LastUpgradeCheck = 2650;
 				TargetAttributes = {
 					AF641D6A2FBEC90300EFD3E1 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					AF641D962FBEDFAE00EFD3E1 = {
 						CreatedOnToolsVersion = 26.5;
 					};
 				};
@@ -100,12 +212,20 @@
 			projectRoot = "";
 			targets = (
 				AF641D6A2FBEC90300EFD3E1 /* Apex */,
+				AF641D962FBEDFAE00EFD3E1 /* ApexWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		AF641D692FBEC90300EFD3E1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF641D952FBEDFAE00EFD3E1 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +242,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AF641D932FBEDFAE00EFD3E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AF641DA82FBEDFB000EFD3E1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AF641D962FBEDFAE00EFD3E1 /* ApexWidgetExtension */;
+			targetProxy = AF641DA72FBEDFB000EFD3E1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		AF641D742FBEC90600EFD3E1 /* Debug */ = {
@@ -251,6 +386,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3AGYM77Y39;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -263,7 +399,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = tuanle03.Apex;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.apex-f1.app";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -282,6 +418,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3AGYM77Y39;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -294,11 +431,71 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = tuanle03.Apex;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.apex-f1.app";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AF641DAC2FBEDFB000EFD3E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3AGYM77Y39;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ApexWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ApexWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.apex-f1.app.widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AF641DAD2FBEDFB000EFD3E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3AGYM77Y39;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ApexWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ApexWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.apex-f1.app.widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -323,6 +520,15 @@
 			buildConfigurations = (
 				AF641D772FBEC90600EFD3E1 /* Debug */,
 				AF641D782FBEC90600EFD3E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF641DAB2FBEDFB000EFD3E1 /* Build configuration list for PBXNativeTarget "ApexWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF641DAC2FBEDFB000EFD3E1 /* Debug */,
+				AF641DAD2FBEDFB000EFD3E1 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -1,0 +1,28 @@
+{
+  "name": "Apex F1",
+  "identifier": "com.tuanle03.apex-source",
+  "sourceURL": "https://raw.githubusercontent.com/tuanle03/apex/main/altstore-source.json",
+  "apps": [
+    {
+      "name": "Apex",
+      "bundleIdentifier": "com.apex-f1.app",
+      "developerName": "Tuan Le",
+      "subtitle": "F1 Schedule & Results",
+      "localizedDescription": "A free, native iOS app for Formula 1 fans. Get race schedules, live session countdowns, driver & constructor standings, circuit diagrams, and home screen / lock screen widgets — no account required.\n\nFeatures:\n• Full season calendar with all sessions (FP1-3, Qualifying, Sprint, Race)\n• Live Driver & Constructor Championship standings\n• Race results and fastest laps\n• Interactive circuit diagrams\n• Home screen widgets (Small, Medium, Large)\n• Lock screen widgets with live countdown timer\n• Session notifications\n• No ads, no account, completely free",
+      "iconURL": "https://raw.githubusercontent.com/tuanle03/apex/main/Apex/Apex/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "E20600",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2025-05-21",
+          "localizedDescription": "Initial release",
+          "downloadURL": "https://github.com/tuanle03/apex/releases/download/v1.0.0/Apex.ipa",
+          "size": 0,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
