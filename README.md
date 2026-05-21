@@ -23,6 +23,13 @@ A native iOS app for Formula 1 fans. Get race schedules, session countdowns, liv
 
 All countdowns update live — no refresh needed.
 
+<img width="585" height="1266" alt="IMG_0932" src="https://github.com/user-attachments/assets/82176104-12a4-47f2-9023-a3697f18c6bd" />
+<img width="585" height="1266" alt="IMG_0931" src="https://github.com/user-attachments/assets/376ef9cc-2537-462c-aabe-d5f0bcbf40b0" />
+<img width="585" height="1266" alt="IMG_0930" src="https://github.com/user-attachments/assets/d2517b37-236d-4629-8df3-3b1ca7b27dbe" />
+<img width="585" height="1266" alt="IMG_0929" src="https://github.com/user-attachments/assets/c13ee937-6ce1-4fba-93bf-4daf596ebbf3" />
+<img width="585" height="1266" alt="IMG_0928" src="https://github.com/user-attachments/assets/f8785baa-2c8f-4a5f-bf6e-7717ca7a7591" />
+
+
 ---
 
 ## Requirements
